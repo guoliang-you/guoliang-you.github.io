@@ -20,6 +20,12 @@ python3 -m http.server 8766 --bind 127.0.0.1
 
 Open `http://127.0.0.1:8766/`.
 
+## Minimal profile page
+
+`/home/` is a standalone introduction for sharing: the existing portrait, name, position, and first profile paragraph. It reuses `assets/css/home.css` and has no navigation to the full website, external profile links, scripts, or visitor tracking. Search engines are asked not to index this page. This is a separate presentation, not access control; the full website remains public at `/`.
+
+Preview at `http://127.0.0.1:8766/home/`. GitHub Pages serves `home/index.html` at `https://guoliang-you.github.io/home/` and redirects `/home` to `/home/`.
+
 ## GitHub Pages
 
 When ready to publish, select **Settings → Pages → Deploy from a branch → master → /(root)**. The `.nojekyll` file keeps the site as plain static HTML. Publishing is controlled separately from pushing code.
