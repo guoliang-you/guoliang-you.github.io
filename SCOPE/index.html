@@ -5,35 +5,214 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
   <title>Semantically Calibrated Evidence Composition for CT Vision-Language Learning</title>
+  <meta name="description" content="Semantically Calibrated Evidence Composition for CT Vision-Language Learning">
+  <meta name="author" content="Guoliang You, Haifan Gong, Xiaomeng Chu">
   <meta name="citation_title" content="Semantically Calibrated Evidence Composition for CT Vision-Language Learning">
   <meta name="citation_author" content="You, Guoliang">
   <meta name="citation_author" content="Gong, Haifan">
   <meta name="citation_author" content="Chu, Xiaomeng">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Semantically Calibrated Evidence Composition for CT Vision-Language Learning">
+  <meta property="og:description" content="Semantically Calibrated Evidence Composition for CT Vision-Language Learning">
   <meta property="og:url" content="https://guoliang-you.github.io/SCOPE/">
+  <meta property="og:image" content="https://guoliang-you.github.io/SCOPE/static/figures/fig1_motivation.webp">
   <link rel="canonical" href="https://guoliang-you.github.io/SCOPE/">
+  <link rel="icon" href="../favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
-  <!-- Shares the OCP-CT project-page layout and stylesheet. Template credits and license in ../OCP-CT/TEMPLATE.md. -->
-  <link rel="stylesheet" href="../OCP-CT/static/css/project.css?v=20261021-5">
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- Layout adapted from Academic Project Page Template by Eliahu Horwitz (CC BY-SA 4.0). See ../OCP-CT/TEMPLATE.md. -->
+  <link rel="stylesheet" href="static/css/scope.css?v=20261208-3">
 </head>
 <body>
-  <main class="hero-body">
-    <h1 class="publication-title"><span class="title-line">Semantically Calibrated Evidence Composition</span> <span class="title-line">for CT Vision-Language Learning</span></h1>
+  <header class="hero-body">
+    <h1 class="publication-title">
+      <span class="title-line">Semantically Calibrated Evidence Composition</span>
+      <span class="title-line">for CT Vision-Language Learning</span>
+    </h1>
     <p class="publication-authors">
       <span class="author-block">Guoliang You<sup>1</sup></span>
       <span class="author-block">Haifan Gong<sup>2,*</sup></span>
       <span class="author-block">Xiaomeng Chu<sup>3,*</sup></span>
     </p>
     <div class="publication-affiliations">
-      <p><sup>1</sup>University of Pennsylvania</p>
-      <p><sup>2</sup>Harvard Medical School</p>
-      <p><sup>3</sup>Yale University</p>
+      <span><sup>1</sup>University of Pennsylvania</span>
+      <span><sup>2</sup>Harvard Medical School</span>
+      <span><sup>3</sup>Yale University</span>
     </div>
     <p class="author-note"><sup>*</sup>Corresponding authors</p>
-    <p class="project-status">Code and project materials coming soon.</p>
+
+    <div class="publication-links">
+      <span class="link-btn inactive" aria-disabled="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        Paper
+      </span>
+      <span class="link-btn inactive" aria-disabled="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        arXiv
+      </span>
+      <span class="link-btn coming-soon" aria-disabled="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        Code
+        <span class="soon-tag">Coming Soon</span>
+      </span>
+      <a class="link-btn" href="#bibtex">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+        BibTeX
+      </a>
+    </div>
+  </header>
+
+  <main class="content-stack">
+    <section id="overview" class="card-section white-card" aria-labelledby="overview-heading">
+      <div class="section-header">
+        <div>
+          <h2 id="overview-heading" class="section-title">Overview</h2>
+          <p class="section-subtitle">Composing anatomy-indexed CT evidence under whole-volume context with study-level semantic calibration.</p>
+        </div>
+        <div class="tab-group" role="tablist" aria-label="Overview illustration switcher">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-overview-tab="paradigm">Paradigm Comparison</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-overview-tab="sketch">Concept Sketch</button>
+        </div>
+      </div>
+
+      <div id="overview-paradigm" class="overview-pane">
+        <div class="figure-frame">
+          <span class="zoom-hint">Click to enlarge</span>
+          <img class="compact-fig" src="static/figures/fig1_motivation.webp" alt="Comparison of Global-Level Alignment, Organ-Level Alignment, and SCOPE" width="1589" height="1828" data-zoomable>
+        </div>
+        <p class="figure-caption">
+          <strong>Global vs. Organ-Level vs. SCOPE.</strong> Global alignment preserves whole-study context while leaving localized evidence implicit (A). Organ-level alignment grounds localized evidence without explicitly composing it under whole-volume context or calibrating it toward study-level semantics (B). <strong>SCOPE</strong> bridges both through <em>Ground&ndash;Compose&ndash;Calibrate&ndash;Integrate</em> (C).
+        </p>
+      </div>
+
+      <div id="overview-sketch" class="overview-pane" style="display: none;">
+        <div class="figure-frame">
+          <span class="zoom-hint">Click to enlarge</span>
+          <img src="static/figures/handdrawn_scope.webp" alt="SCOPE visual concept sketch showing whole CT context, organ evidence, summary-derived training supervision, and integrated representation" width="2048" height="1152" loading="lazy" data-zoomable>
+        </div>
+        <p class="figure-caption">
+          <strong>SCOPE at a glance.</strong> Whole-volume CT features preserve unrestricted examination context while anatomy-indexed queries extract localized organ evidence. Summary-derived training supervision calibrates the composed evidence before residual integration into the global representation.
+        </p>
+      </div>
+    </section>
+
+    <section id="abstract" class="card-section" aria-labelledby="abstract-heading">
+      <div class="section-header">
+        <h2 id="abstract-heading" class="section-title">Abstract</h2>
+      </div>
+      <div class="abstract-content">
+        <p>
+          Learning transferable representations from CT-report pairs requires combining whole-volume context with anatomy-specific evidence. Existing methods typically emphasize either global CT-report alignment or fine-grained anatomy-level correspondence. Global alignment preserves broad study context but leaves the contribution of localized evidence implicit, whereas anatomy-level alignment explicitly grounds local findings but does not specify how independently represented evidence should interact, acquire study-level meaning, and contribute to a global CT representation. To address this gap, we propose <strong>SCOPE</strong> (<em>Semantic Calibration Of comPosed Evidence</em>), a framework for semantically calibrated evidence composition in CT vision-language learning. Under organ-specific report supervision, mask-guided queries with fixed anatomical identities extract context-aware organ evidence from shared, uncropped volumetric features, while an unrestricted global query retains access to whole-volume context. The global query then drives Local-Global Coupling to compose the organ evidence into a unified evidence representation. The composed evidence is subsequently calibrated using the diagnostic summary, providing study-level semantic supervision beyond local organ descriptions, and is finally integrated as a controlled residual into a context-preserving whole-volume representation aligned with the complete report. This progressive pathway connects localized evidence with study-level semantics without reducing the CT representation to a predefined set of organs. On CT-RATE and RadChestCT, SCOPE achieves macro AUCs of 85.0 and 72.2, respectively, outperforming the previous SOTA by 7.2 and 3.1, while also yielding substantial gains in linear probing and cross-modal retrieval. These results demonstrate the effectiveness of semantically calibrated evidence composition.
+        </p>
+      </div>
+    </section>
+
+    <section id="architecture" class="card-section white-card" aria-labelledby="architecture-heading">
+      <div class="section-header">
+        <h2 id="architecture-heading" class="section-title">Architecture</h2>
+      </div>
+      <div class="figure-frame">
+        <span class="zoom-hint">Click to enlarge</span>
+        <img src="static/figures/fig2_architecture.webp" alt="Architecture of SCOPE showing Context-Preserving Whole-Volume Pathway, Report-Mediated Evidence Composition Pathway, and Hierarchical Report Supervision" width="2676" height="1478" loading="lazy" data-zoomable>
+      </div>
+      <p class="figure-caption">
+        <strong>Overview of the SCOPE framework.</strong> A context-preserving whole-volume pathway retains unrestricted 3D examination context (A), while a parallel report-mediated pathway grounds anatomy-indexed queries, composes them via Local-Global Coupling, calibrates study-level semantics against diagnostic summaries, and integrates the calibrated evidence as a controlled residual aligned with the complete report (B&ndash;C).
+      </p>
+    </section>
+
+    <section id="visualization" class="card-section" aria-labelledby="visualization-heading">
+      <div class="section-header">
+        <div>
+          <h2 id="visualization-heading" class="section-title">Visualization</h2>
+          <p class="section-subtitle">Qualitative organ-occlusion sensitivity for a heart-associated finding.</p>
+        </div>
+      </div>
+      <div class="figure-frame">
+        <span class="zoom-hint">Click to enlarge</span>
+        <img src="static/figures/fig3_occlusion.webp" alt="Organ-occlusion sensitivity comparing Original CT, CT-CLIP diffuse response, and SCOPE cardiac-concentrated response" width="1629" height="452" loading="lazy" data-zoomable>
+      </div>
+      <p class="figure-caption">
+        Compared with CT-CLIP's diffuse responses extending outside the target anatomy, <strong>SCOPE</strong> concentrates prediction sensitivity compactly within the cardiac region.
+      </p>
+    </section>
+
+    <section id="bibtex" class="card-section white-card" aria-labelledby="bibtex-heading">
+      <div class="section-header">
+        <h2 id="bibtex-heading" class="section-title">BibTeX</h2>
+        <button id="copy-bibtex-btn" class="copy-btn" type="button">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          <span>Copy BibTeX</span>
+        </button>
+      </div>
+      <div class="bibtex-box">
+<pre id="bibtex-code">@article{you2026scope,
+  title={Semantically Calibrated Evidence Composition for {CT} Vision-Language Learning},
+  author={You, Guoliang and Gong, Haifan and Chu, Xiaomeng},
+  journal={arXiv preprint arXiv:2608.00239},
+  year={2026}
+}</pre>
+      </div>
+    </section>
   </main>
+
+  <footer class="page-footer">
+    <p>
+      SCOPE Project Page &middot; Layout adapted from the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener noreferrer">Academic Project Page Template</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>).
+    </p>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged figure preview">
+    <div class="lightbox-inner">
+      <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+      <img id="lightbox-img" src="" alt="">
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('[data-overview-tab]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-overview-tab');
+        document.querySelectorAll('[data-overview-tab]').forEach((b) => {
+          b.classList.toggle('active', b === btn);
+          b.setAttribute('aria-selected', b === btn ? 'true' : 'false');
+        });
+        document.getElementById('overview-paradigm').style.display = target === 'paradigm' ? '' : 'none';
+        document.getElementById('overview-sketch').style.display = target === 'sketch' ? '' : 'none';
+      });
+    });
+
+    const copyBtn = document.getElementById('copy-bibtex-btn');
+    copyBtn.addEventListener('click', async () => {
+      const text = document.getElementById('bibtex-code').innerText;
+      try {
+        await navigator.clipboard.writeText(text);
+        copyBtn.classList.add('copied');
+        copyBtn.querySelector('span').textContent = 'Copied!';
+        setTimeout(() => {
+          copyBtn.classList.remove('copied');
+          copyBtn.querySelector('span').textContent = 'Copy BibTeX';
+        }, 2000);
+      } catch (_) {}
+    });
+
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    document.querySelectorAll('[data-zoomable]').forEach((img) => {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightbox.classList.add('open');
+      });
+    });
+    const closeLightbox = () => lightbox.classList.remove('open');
+    document.getElementById('lightbox-close').addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+  </script>
 </body>
 </html>
